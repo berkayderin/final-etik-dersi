@@ -1,0 +1,43 @@
+seed,group,level,n_pos,recall
+13,cinsiyet,F,42,1.0
+13,cinsiyet,M,15,1.0
+13,cinsiyet,U,2,1.0
+13,yaş,40–64,28,1.0
+13,yaş,<40,14,1.0
+13,yaş,≥65,17,1.0
+13,alt tip,compensated hypothyroid,37,1.0
+13,alt tip,primary hypothyroid,22,1.0
+42,cinsiyet,F,39,1.0
+42,cinsiyet,M,16,0.9375
+42,cinsiyet,U,3,1.0
+42,yaş,40–64,25,0.96
+42,yaş,<40,15,1.0
+42,yaş,≥65,18,1.0
+42,alt tip,compensated hypothyroid,41,1.0
+42,alt tip,primary hypothyroid,16,1.0
+42,alt tip,secondary hypothyroid,1,0.0
+101,cinsiyet,F,43,0.9767441860465116
+101,cinsiyet,M,15,1.0
+101,yaş,40–64,32,0.96875
+101,yaş,<40,17,1.0
+101,yaş,≥65,9,1.0
+101,alt tip,compensated hypothyroid,33,1.0
+101,alt tip,primary hypothyroid,24,1.0
+101,alt tip,secondary hypothyroid,1,0.0
+2025,cinsiyet,F,45,0.8444444444444444
+2025,cinsiyet,M,13,0.9230769230769231
+2025,cinsiyet,U,1,1.0
+2025,yaş,40–64,31,0.9032258064516129
+2025,yaş,<40,13,0.8461538461538461
+2025,yaş,≥65,15,0.8
+2025,alt tip,compensated hypothyroid,41,0.8536585365853658
+2025,alt tip,primary hypothyroid,18,0.8888888888888888
+31337,cinsiyet,F,45,0.9777777777777777
+31337,cinsiyet,M,10,1.0
+31337,cinsiyet,U,3,1.0
+31337,yaş,40–64,25,0.96
+31337,yaş,<40,15,1.0
+31337,yaş,≥65,18,1.0
+31337,alt tip,compensated hypothyroid,37,1.0
+31337,alt tip,primary hypothyroid,20,1.0
+31337,alt tip,secondary hypothyroid,1,0.0
