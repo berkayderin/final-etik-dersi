@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+deney/.venv/
+
+# indirilen arşiv (s0 yeniden indirir)
+deney/data/raw/thyroid.zip
+
+# run_all.sh ile yeniden üretilebilen ara çıktılar
+deney/results/s1/
+deney/results/s3/
+deney/results/s4/
+deney/results_run2/
